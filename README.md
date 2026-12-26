@@ -15,4 +15,16 @@
 
 <p align="center">Tap a shop to step inside.</p>
 
+<p align="center">
+  <img src="./assets/khelaghor.svg" width="100%" alt="খেলাঘর, the playroom">
+  <a href="https://futureflowacademy.vercel.app/khelaghor/golap/"><img src="./assets/play-golap.svg" width="32%" alt="ভালোবাসার গোলাপ: a 3D rose made of 'I love you' in 60 languages"></a>
+  <a href="https://futureflowacademy.vercel.app/khelaghor/bodna/"><img src="./assets/play-bodna.svg" width="32%" alt="জ্যান্ত বদনা: a talking 3D water pot"></a>
+  <a href="https://futureflowacademy.vercel.app/khelaghor/quiz/"><img src="./assets/play-quiz.svg" width="32%" alt="AI কুইজ: an eight-question AI quiz"></a>
+  <a href="https://futureflowacademy.vercel.app/khelaghor/cv-mil/"><img src="./assets/play-cv-mil.svg" width="32%" alt="সিভি-মিল: see how well a CV matches a job"></a>
+  <a href="https://futureflowacademy.vercel.app/khelaghor/gyan/"><img src="./assets/play-gyan.svg" width="32%" alt="পকেট-জ্ঞান: answers from your own notes, shown in 3D"></a>
+  <a href="https://futureflowacademy.vercel.app/khelaghor/prompt-jhuli/"><img src="./assets/play-prompt-jhuli.svg" width="32%" alt="প্রম্পট-ঝুলি: useful Bangla prompts in a spinning helix"></a>
+</p>
+
+<p align="center">Built for Future Flow. Tap a screen to play.</p>
+
 <img src="./assets/cat.svg" width="100%" alt="Tilottoma walking along a rooftop">
